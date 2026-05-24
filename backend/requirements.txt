@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+requests
+sqlalchemy
+passlib
+bcrypt
+python-jose
+transformers
+torch
+networkx
+rasterio
+numpy
