@@ -1,12 +1,25 @@
 from transformers import pipeline
 
 
-classifier = pipeline(
-    "sentiment-analysis"
-)
+classifier = None
+
+
+def load_model():
+
+    global classifier
+
+    if classifier is None:
+
+        classifier = pipeline(
+            "sentiment-analysis",
+            model="distilbert/distilbert-base-uncased-finetuned-sst-2-english",
+            revision="714eb0f"
+        )
 
 
 def analyze_social_pulse(texts):
+
+    load_model()
 
     panic_keywords = [
 
